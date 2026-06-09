@@ -1,0 +1,144 @@
+.venue-details-page {
+    background-color: #fffaf7;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.details-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.info-column {
+    flex: 2; 
+}
+
+.booking-sidebar {
+    flex: 1; 
+}
+
+.hero-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.header-text h1 {
+    font-size: 32px;
+    margin: 20px 0 5px;
+}
+
+.location-tag {
+    color: #ff6666;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+.booking-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 40px;
+    border: 1px solid #ffe0d5;
+}
+
+.price span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff6666;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.confirm-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to right, #ffcc33, #ff6666);
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.amenities-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.amenity {
+    background: #ffebeb;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+
+@media (max-width: 900px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+}
+
+.back-btn {
+    background-color: transparent;
+    color: #ff6666;
+    border: 2px solid #ff6666;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+    width: fit-content;
+}
+
+.back-btn:hover {
+    background-color: #ff6666;
+    color: white;
+    transform: translateX(-5px);
+    box-shadow: 0 4px 12px rgba(255, 102, 102, 0.2);
+}
+
+.back-btn::before {
+    content: '←';
+    font-size: 18px;
+    line-height: 0;
+}
